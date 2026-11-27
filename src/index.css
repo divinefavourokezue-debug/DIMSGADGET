@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-sans: "Lora", Georgia, "Times New Roman", serif;
+  --font-mono: "Lora", Georgia, "Times New Roman", serif;
   --color-brand-black: #0A0A0A;
   --color-brand-deep: #111111;
   --color-brand-orange: #FF7900;
@@ -12,17 +12,59 @@
 }
 
 @layer base {
-  html {
+  html,
+  body {
     font-family: var(--font-sans);
+    font-style: italic;
+    font-weight: 700;
     scroll-behavior: smooth;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
   }
+}
 
-  h1, h2, h3, h4, .font-display {
-    font-family: var(--font-display);
-    letter-spacing: -0.02em;
-  }
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+span,
+a,
+button,
+input,
+select,
+textarea,
+li,
+label,
+dt,
+dd {
+  font-style: italic;
+}
+
+p,
+span,
+a,
+button,
+input,
+select,
+textarea,
+li,
+label,
+dt,
+dd {
+  font-weight: 700;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: -0.015em;
 }
 
 .tabular-nums {
