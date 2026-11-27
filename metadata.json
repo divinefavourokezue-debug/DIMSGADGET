@@ -1,0 +1,6 @@
+{
+  "name": "DIM'S GADGET",
+  "description": "DIM'S GADGET — Technology. Style. Quality. Premium smartphones, laptops, wireless audio, power banks, smartwatches, and everyday tech essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
